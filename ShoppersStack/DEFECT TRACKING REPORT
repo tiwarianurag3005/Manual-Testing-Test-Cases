@@ -1,0 +1,90 @@
+# SHOPPERSSTACK – DEFECT TRACKING REPORT
+
+**Project:** ShoperStack Merchant Signup  
+**Testing Type:** Manual Testing  
+**Document:** Sample Defect Tracking Log
+
+## Defect 1: Phone Number Accepts Less Than 10 Digits
+- **Severity:** Medium
+- **Priority:** Medium
+- **Steps:** Enter a 5-digit phone number and move to the next field.
+- **Expected Result:** The system should reject the number.
+- **Actual Result:** Sample observation: The field accepts the short number.
+- **Status:** Needs Verification
+
+## Defect 2: Invalid Email Format Accepted
+- **Severity:** High
+- **Priority:** High
+- **Steps:** Enter an email without @ and attempt registration.
+- **Expected Result:** An email validation message should appear.
+- **Actual Result:** Sample observation: Invalid email is accepted.
+- **Status:** Needs Verification
+
+## Defect 3: State Dropdown Enabled Without Country
+- **Severity:** Medium
+- **Priority:** Medium
+- **Steps:** Open State dropdown without selecting a country.
+- **Expected Result:** State dropdown should remain disabled.
+- **Actual Result:** Sample observation: State dropdown is clickable.
+- **Status:** Needs Verification
+
+## Defect 4: Password Accepts Less Than 6 Characters
+- **Severity:** High
+- **Priority:** High
+- **Steps:** Enter a password shorter than 6 characters.
+- **Expected Result:** Password should be rejected.
+- **Actual Result:** Sample observation: Short password is accepted.
+- **Status:** Needs Verification
+
+## Defect 5: Registration Proceeds Without Terms Acceptance
+- **Severity:** High
+- **Priority:** High
+- **Steps:** Leave the required terms acceptance checkbox unchecked and click Register.
+- **Expected Result:** Registration should be blocked.
+- **Actual Result:** Sample observation: Registration proceeds.
+- **Status:** Needs Verification
+
+## Defect 6: First Name Accepts Only Numeric Values
+- **Severity:** Medium
+- **Priority:** Medium
+- **Steps:** Enter only numbers in the First Name field.
+- **Expected Result:** Numeric-only input should be rejected.
+- **Actual Result:** Sample observation: Numeric input is accepted.
+- **Status:** Needs Verification
+
+## Defect 7: Last Name Accepts Invalid Special Characters
+- **Severity:** Medium
+- **Priority:** Medium
+- **Steps:** Enter unsupported special characters in Last Name.
+- **Expected Result:** Unsupported characters should be rejected.
+- **Actual Result:** Sample observation: Special characters are accepted.
+- **Status:** Needs Verification
+
+## Defect 8: Both Gender Radio Buttons Can Be Selected
+- **Severity:** Medium
+- **Priority:** Medium
+- **Steps:** Select Male and then Female.
+- **Expected Result:** Only one option should remain selected.
+- **Actual Result:** Sample observation: Both options remain selected.
+- **Status:** Needs Verification
+
+## Defect 9: GSTN Field Accepts Invalid Length
+- **Severity:** High
+- **Priority:** High
+- **Steps:** Enter a value that does not match the configured GSTN format.
+- **Expected Result:** Invalid GSTN should be rejected.
+- **Actual Result:** Sample observation: Invalid-length value is accepted.
+- **Status:** Needs Verification
+
+## Defect 10: Register Button Does Not Respond
+- **Severity:** High
+- **Priority:** High
+- **Steps:** Fill all mandatory fields with valid data and click Register.
+- **Expected Result:** Registration process should start.
+- **Actual Result:** Sample observation: No response occurs.
+- **Status:** Needs Verification
+
+---
+
+**Prepared for:** Manual Testing Portfolio  
+**Application:** ShoperStack Merchant Signup
