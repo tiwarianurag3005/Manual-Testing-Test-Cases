@@ -1,7 +1,7 @@
-# Manual Testing Portfolio – IRCTC & ShoperStack
+# Manual Testing Portfolio – IRCTC & ShoppersStack
 
 ## Project Overview
-This repository contains manual testing projects based on two web applications: **IRCTC** and **ShoperStack**.
+This repository contains manual testing projects based on two web applications: **IRCTC** and **ShoppersStack**.
 
 The projects focus on functional testing, test case design, positive and negative testing, smoke testing, integration testing, regression testing, and defect tracking.
 
@@ -25,7 +25,7 @@ Manual testing of the IRCTC web application, focusing on registration functional
 | `IRCTC_Smoke_Integration_Regression_Scenarios.xlsx` | Positive and negative scenarios for different testing types. |
 | `IRCTC_Defect_Tracking_Log.xlsx` | Defect observations and retest tracking. |
 
-### 2. ShoperStack Merchant Signup Testing Project
+### 2. ShoppersStack Merchant Signup Testing Project
 Manual testing of the ShoperStack Merchant Signup module, covering form fields, dropdowns, validations, and registration workflows.
 
 **Testing Activities:**
@@ -40,8 +40,8 @@ Manual testing of the ShoperStack Merchant Signup module, covering form fields, 
 **Project Files:**
 | File Name | Description |
 |---|---|
-| `ShoperStack_Merchant_Signup_Test_Cases.xlsx` | Contains 99 manual test scenarios for merchant signup components. |
-| `ShoperStack_Smoke_Integration_Regression_Scenarios.xlsx` | Positive and negative testing scenarios. |
+| `ShoppersStack_Merchant_Signup_Test_Cases.xlsx` | Contains 99 manual test scenarios for merchant signup components. |
+| `ShoppersStack_Smoke_Integration_Regression_Scenarios.xlsx` | Positive and negative testing scenarios. |
 | `ShoperStack_Defect_Tracking_Log.xlsx` | Defect tracking template. |
 
 ## Tools Used
@@ -64,7 +64,7 @@ Test cases include:
 Defect reports include defect descriptions, reproduction steps, severity, priority, expected and actual results, and retest status.
 
 ## Note
-These projects are created for manual testing practice and portfolio demonstration. Sample defect scenarios are hypothetical and should be verified in the respective applications before being reported as actual defects.
+These projects are created for manual testing practice and portfolio demonstration.
 
 ## Project Objective
 To demonstrate practical knowledge of manual testing, test case preparation, validation testing, different testing methodologies, and defect documentation.
