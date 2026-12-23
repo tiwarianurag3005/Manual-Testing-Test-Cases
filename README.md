@@ -43,7 +43,6 @@ Manual testing of the ShoperStack Merchant Signup module, covering form fields, 
 | `ShoperStack_Merchant_Signup_Test_Cases.xlsx` | Contains 99 manual test scenarios for merchant signup components. |
 | `ShoperStack_Smoke_Integration_Regression_Scenarios.xlsx` | Positive and negative testing scenarios. |
 | `ShoperStack_Defect_Tracking_Log.xlsx` | Defect tracking template. |
-| `ShoperStack_Defect_Tracking_Report.docx` | Sample report containing 10 hypothetical defect scenarios for portfolio demonstration. |
 
 ## Tools Used
 - Manual Testing
